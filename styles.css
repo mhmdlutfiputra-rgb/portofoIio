@@ -1,0 +1,163 @@
+*{
+    margin: o;
+    padding: 0;
+    font-family: sans-serif;
+}
+body {
+    
+    width: 100%;
+    height: 50vh;
+    background: rgb(38, 84, 128);
+}
+
+.logo{
+    width: 3%;
+    height: auto;
+    top: 10%;  
+    position: absolute;
+    left: 10%;
+    bottom: 0;
+}
+
+
+.detel{
+    margin-left: 10%;
+    margin-top: 20%;
+}
+
+.detel h1{
+    font-size: 40px;
+    color: #0000009f;
+    margin-bottom:20px ;
+}
+
+span{
+    color: white;
+}
+
+.detel p{
+    color:white;
+    line-height: 22px;
+    
+}
+
+.detel a{
+     background-color: #212121;
+     padding: 10px 18px;
+     text-decoration: none;
+     font-weight: bold;
+     color: white;
+     display: inline-block;
+     margin: 30px 0;
+     border-radius: 5px;
+}
+
+.images{
+    width: 45%;
+    height: 80%;
+    position: absolute;
+    bottom: 0;
+    right: 100px;
+}
+
+.images img{
+    height: 1%;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    transition: bottom 1s, left 1s;
+}
+
+.images .Shape{
+    width: 70%;
+    height: auto;
+    bottom: 0,1cqmax;
+}
+
+.images .saya{
+   bottom: 0dvb;
+   width: auto;
+   height: 77%;
+  
+}
+
+.box{
+   left: 11%;
+   position: absolute;
+   justify-content: space-between;
+
+}
+
+.box a{
+    display:inline-flex ;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 100%;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    line-height: 100px;
+}
+
+.u a{
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    right: 38%;
+    top: 14%;
+    font-size: 19px;
+    border-radius: 100px;
+    background-color: black;
+    background-color: #212121;
+     padding: 10px 18px;
+     text-decoration: none;
+     font-weight: bold;
+     color: white;
+     display: inline-block;
+     margin: 30px 0;
+     border-radius: 5px;
+  
+}
+
+.p a{
+    text-decoration: none;
+    color:white ;
+    position: absolute;
+    right: 26%;
+    top: 14%;
+    font-size: 19px;
+    border-radius: 100px;
+    background-color: black;
+    background-color: #212121;
+     padding: 10px 18px;
+     text-decoration: none;
+     font-weight: bold;
+     color: white;
+     display: inline-block;
+     margin: 30px 0;
+     border-radius: 5px;
+}
+
+.t a{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    right: 11%;
+    top: 14%;
+    font-size: 19px;
+    border-radius: 100px;
+    background-color: black;
+    background-color: #212121;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+    margin: 30px 0;
+    border-radius: 5px;
+}
